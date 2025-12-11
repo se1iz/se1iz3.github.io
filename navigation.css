@@ -1,0 +1,35 @@
+    nav a {
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+        padding: 15px;
+        display: inline-block;
+    }
+    ul {
+        display: inline;
+        margin: 0;
+        padding: 0;
+    }
+    ul li {display: inline-block;}
+    ul li:hover{background-image: url(nav_hover.png); }
+    ul li:hover ul {display: block;}
+    ul li ul{
+        position: absolute;
+        width: 190px;
+        display: none;
+    }
+    ul li ul li {
+        display: block;
+    }
+    ul li ul li a {display: block !important;}
+    ul li ul li:hover {background: ;}
+    a {
+        text-decoration: none;
+    }
+    #hover1 {
+        background-image: url(nav_hover2.png);
+    }
+    #hover2 {
+        background-image: url(nav_hover3.png);
+        background-repeat: no-repeat;
+    }

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+    }
+    body {
+        background-color: #140E0E;
+    }
+    header {
+        display: flex;
+        justify-content: center;
+    }
+    /* 네비게이션 */
+    nav {
+        background-image: url(navigation_.png);
+        width: 1280px;
+        height: 75px;
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        padding-right: 20px;
+        margin: 0 auto;
+        margin-bottom: 0;
+    }
+    nav a {
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+        padding: 15px;
+        display: inline-block;
+    }
+    ul {
+        display: inline;
+        margin: 0;
+        padding: 0;
+    }
+    ul li {display: inline-block;}
+    ul li:hover{background-image: url(nav_hover.png); }
+    ul li:hover ul {display: block;}
+    ul li ul{
+        position: absolute;
+        width: 190px;
+        display: none;
+    }
+    ul li ul li {
+        display: block;
+    }
+    ul li ul li a {display: block !important;}
+    a {
+        text-decoration: none;
+    }
+    #hover1 {
+        background-image: url(nav_hover2.png);
+    }
+    #hover2 {
+        background-image: url(nav_hover3.png);
+        background-repeat: no-repeat;
+    }
+    .hover1:hover::after {
+        content: "";
+        inset: 0;
+        background-image: url(video_basic_hover.png);
+    }
+    .layout-container {
+        max-width: 1280px;
+        margin: 30px auto;
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        flex-wrap: wrap;
+        background-image: url(coupang_banner.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+    aside {
+        width: 600px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    aside img {
+        max-width: 100%;
+        padding-top: 450px;
+    }
+    aside .box {
+        padding: 0px;
+        border-radius: 10px;
+    }
+    aside p {
+        font-size: 48px;
+        font-weight: bolder;
+    }
+    main {
+        width: 500px;
+        min-height: 720px;
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    main img {
+        max-width: 100%;
+        border-radius: 10px;
+    }
+    @media (max-width: 1024px) {
+        aside, main {
+            width: 100%;
+        }
+    }
+    .table-wrap {
+        max-width: 1280px;
+        margin: 40px auto 100px auto;
+    }
+    table, tr, th, td {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: #ffffff11;
+        border-radius: 10px;
+        overflow: hidden;
+        table-layout: fixed;
+        padding: 15px;
+    }
+    table th, table td {
+        border: 1px solid #ff8080;
+        padding: 20px;
+        text-align:left;
+        color: #eee;
+    }
+    table th {
+        background-color: #cccccc66;
+        font-weight: bold;
+    }
+    table th:first-child,
+    table td:first-child {
+        width:180px;
+        white-space: nowrap;
+    }
+    h1 {
+        color: white;
+        text-align: center;
+    }
+</style>
+<body>
+    <header>
+        <a href="index.html"><img src="Bamti_hiphipdong.png"></a>
+    </header>
+    <nav>
+        <ul>
+            <li>
+                <a href="index.html"><img src="video.png" alt=""></a>
+                <ul>
+                    <li id="hover1"><a href="video_basic.html" clas="hover1"><img src="video_basic.png" alt=""></a></li>
+                    <li id="hover2"><a href="motion.html"><img src="motion.png" alt=""></a></li>
+                </ul>
+            </li>
+        </ul>
+        <ul>
+            <li>
+                <a href="index.html"><img src="gifack.png" alt=""></a>
+                <ul>
+                    <li id="hover1"><a href="gifack_basic_last.html" clas="hover1"><img src="gifack_last.png" alt=""></a></li>
+                    <li id="hover1"><a href="coupang.html"><img src="contants_middle.png" alt=""></a></li>
+                    <li id="hover2"><a href="kaywon.html"><img src="contants_last.png" alt=""></a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <div class="layout-container">
+        <aside>
+            <img src="coupang.png" alt="" width="200px">
+            <div class="box"><p>메인 & 상세페이지</p></div>
+            <div class="box"><p>리뉴얼 기획안</p></div>
+        </aside>
+        <main>
+            <img src="" alt="">
+        </main>
+    </div>
+    <h1>프로젝트 브리프</h1>
+    <div class="table-wrap">
+        <table>
+            <tr>
+                <th>항목</th>
+                <th>내용</th>
+            </tr>
+            <tr><td>프로젝트 명</td><td>쿠팡 로켓배송 메인페이지 리뉴얼</td></tr>
+            <tr><td>프로젝트 목표</td><td>사용자가 관심사에 맞춰 제품을 쉽고 빠르게 탐색·비교·구매할 수 있도록 정보 구조를 재정립한다. 브랜드의 맞춤형 알고리즘을 경험시켜 구매율을 높인다.</td></tr>
+            <tr><td>타겟</td><td>- 주사용자 : 40~50대<br>
+                 → 간편한 탐색, 명확한 카테고리 구분, 신뢰할 수 있는 품질 강조, 맞춤형 상품<br>
+- 부사용자 : 20~30대<br> → 직관적 인터페이스, 추천상품·리뷰 신뢰성, 빠른 구매 경험 중시</td></tr>
+            <tr><td>핵심 개선 사항</td><td>1. AI가 식품에 대한 상품 이해, 사용자 추천,  AI가 발견한 주의사항 등을 전달하여 사용자들에게 핵심정보를 보여준다.<br>
+2. 사용자 맞춤형 카테고리를 만들어 빠르게 관심사에 접근있게 돕는다. ( 관심사와 관련된 제품과 현재 인기상품들을 각 3개의 탭으로 나열하여 보여줌 ) <br>
+3. 기존 리뷰, 상품 문의, 배송 / 교환 / 반품안내에서 정보 요약과 카드 형태의 UI를 이용하여 사용자가 보기 쉽게 제작한다.</td></tr>
+            <tr><td>기대효과</td><td>사용자 개인 맞춤화를 통한 로켓배송 브랜드 인지도 및 신뢰도 향상, 주사용자 층의 강화, 이탈률 감소, →구매율 강화</td></tr>
+            <tr><td>매체</td><td>PC, 모바일</td></tr>
+            <tr><td>일정</td><td>11.03 (프로젝트 브리핑, 3C 분석) 11.10 (SWOT분석, 정보수집, 사용자 정의) 11.17 (포지셔닝 맵, 벤치마킹, 설문조사) 12.01 (정보구조 설계도, 스토리보드) </td></tr>            </table>
+    </div>
+    <footer class="footer">
+        <p>@dmsgyrla @whoisapple_ @jimin112006 @se1i_z</p>
+    </footer>
+</body>
+</html>
