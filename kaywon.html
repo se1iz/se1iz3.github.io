@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+    }
+    body {
+        background-color: #140E0E;
+    }
+    header {
+        display: flex;
+        justify-content: center;
+    }
+    /* 네비게이션 */
+    nav {
+        background-image: url(navigation_.png);
+        width: 1280px;
+        height: 75px;
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        padding-right: 20px;
+        margin: 0 auto;
+        margin-bottom: 0;
+    }
+    nav a {
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+        padding: 15px;
+        display: inline-block;
+    }
+    ul {
+        display: inline;
+        margin: 0;
+        padding: 0;
+    }
+    ul li {display: inline-block;}
+    ul li:hover{background-image: url(nav_hover.png); }
+    ul li:hover ul {display: block;}
+    ul li ul{
+        position: absolute;
+        width: 190px;
+        display: none;
+    }
+    ul li ul li {
+        display: block;
+    }
+    ul li ul li a {display: block !important;}
+    a {
+        text-decoration: none;
+    }
+    #hover1 {
+        background-image: url(nav_hover2.png);
+    }
+    #hover2 {
+        background-image: url(nav_hover3.png);
+        background-repeat: no-repeat;
+    }
+    .hover1:hover::after {
+        content: "";
+        inset: 0;
+        background-image: url(video_basic_hover.png);
+    }
+    .main-hero {
+        width: 1280px;
+        margin: 60px auto;
+        text-align: left;
+        position: relative;
+    }
+    .main-hero .hero-text {
+        position: absolute;
+        top: 50%;
+        left: 25%;
+        transform: translate(-50%, -50%);
+        z-index: 10;
+        margin: 5px 0;
+        line-height: 1.1;
+    }
+    .main-hero .hero-text h1 {
+        color: black;
+        font-size: 72px;
+        padding: 20px;
+    }
+    .main-hero .hero-image img {
+        width: 1280px;
+        border-radius: 10px;
+    }
+    table.layout {
+        width: 1280px;
+        border-collapse: separate;
+        border-spacing: 20px;
+        margin: 0 auto;
+    }
+    table.layout td {
+        border: 1px solid #e5b4b4;
+        border-radius: 15px;
+        overflow: hidden;
+        padding: 0;
+        vertical-align: top;
+    }
+    .box-top {
+        background: #d9d9d9;
+        padding: 20px;
+        text-align: center;
+        border-bottom: 1px solid #e5b4b4;
+    }
+    .box-bottom {
+        background: #ffffff;
+        padding: 40px 20px;
+        height: 150px;
+        text-align: center;
+    }
+    .title-box {
+        border: 1px solid #e5b4b4;
+        width: 100%;
+        max-width: 1280px;
+        padding: 25px;
+        border-radius: 10px;
+        margin-bottom: 40px;
+        text-align: center;
+        margin: 0 auto;
+    }
+    @media (max-width: 900px){
+        table.layout td {
+            display: inline-block;
+            width: calc(50%-20px);
+            margin-bottom: 20px;
+        }
+    }
+    @media (max-width: 600px) {
+        table.layout td {
+            width: 100%;
+            display: block;
+        }
+    }
+    .gallery-title {
+        text-align: center;
+        color: whitesmoke;
+        margin-top: 80px;
+        margin-bottom: 40px;
+    }
+    .image-gallery {
+        width: 1280px;
+        margin: 0 auto 100px auto;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        gap: 30px;
+    }
+    .image-gallery img {
+        width:100%;
+        height: auto;
+        border: 10px;
+    }
+    h1 {
+        color: whitesmoke;
+    }
+    div h1 {
+        padding: 50px;
+    }
+    .footer {
+        background: #000;
+        padding: 30px;
+        text-align: center;
+        color: white;
+    }
+</style>
+<body>
+    <header>
+        <a href="index.html"><img src="Bamti_hiphipdong.png"></a>
+    </header>
+    <nav>
+        <ul>
+            <li>
+                <a href="index.html"><img src="video.png" alt=""></a>
+                <ul>
+                    <li id="hover1"><a href="video_basic.html" clas="hover1"><img src="video_basic.png" alt=""></a></li>
+                    <li id="hover2"><a href="motion.html"><img src="motion.png" alt=""></a></li>
+                </ul>
+            </li>
+        </ul>
+        <ul>
+            <li>
+                <a href="index.html"><img src="gifack.png" alt=""></a>
+                <ul>
+                    <li id="hover1"><a href="gifack_basic_last.html" clas="hover1"><img src="gifack_last.png" alt=""></a></li>
+                    <li id="hover1"><a href="coupang.html"><img src="contants_middle.png" alt=""></a></li>
+                    <li id="hover2"><a href="kaywon.html"><img src="contants_last.png" alt=""></a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <main class="main-hero">
+        <div class="hero-text">
+            <h1>계원예술대학교</h1>
+            <h1>사이트 리뉴얼 기획안</h1>
+        </div>
+        <div class="hero-image">
+            <img src="kaywon.png" alt="">
+        </div>
+    </main>
+    <table class="layout">
+        <tr>
+            <td>
+                <div><h1>SWOT분석</h1></div>
+                <div><p></p></div>
+            </td>
+            <td>
+                <div class="box-top"><p>Strength 강점</p></div>
+                <div class="box-bottom"><p>퀵 서비스 메뉴로 자주 사용하는 기능에 빠르게 접근 가능. SNS 연계를 통해 학교 활동과 소식을 외부에 홍보함</p></div>
+            </td>
+            <td>
+                <div class="box-top"><p>Weakness 약점</p></div>
+                <div class="box-bottom"><p>메뉴와 하위 항목이 많아 주요 콘텐츠가 묻힐 수 있음.배너, 퀵 서비스, 공지 영역이 비슷한 비중으로 배치되어 위계
+가 불분명함.모바일 화면에서 메뉴와 배너가 동시에 노출되어 복잡함.</p></div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="box-top"><p>Opportunity 기회</p></div>
+                <div class="box-bottom"><p>핵심 콘텐츠로 연결되는 버튼을 배치해 행동을 유도 가능.
+온라인 졸업작품관으로 예술대학 특성을 강조할 수 있음.
+카드형 뉴스와 SNS 연계로 최신 소식과 활동을 효과적으로
+전달할 수 있음.</p></div>
+            </td>
+            <td>
+                <div class="box-top"><p>SO 전략</p></div>
+                <div class="box-bottom"><p>기존 퀵 서비스 메뉴를 재학생과 비재학생의 주요 니즈를
+반영하여 사용자가 원하는 핵심 콘텐츠로 바로 이동하게끔 디자인함. SNS 연계 기능을 강화하여 졸업 작품을 소개하여 홍보함.</p></div>
+            </td>
+            <td>
+                <div class="box-top"><p>WO 전략</p></div>
+                <div class="box-bottom"><p>핵심 콘텐츠는 크기와 위치를 달리해 시선을 유도함.
+메인 페이지 콘텐츠를 사용자 목적과 중요도에 따라 섹션별
+로 분리하고 디자인함</p></div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="box-top"><p>Threat 위협</p></div>
+                <div class="box-bottom"><p>타 대학 사이트가 직관적인 정보 제공으로 경쟁력을 확보
+빠른 웹 디자인 트렌드 변화에 뒤처질 위험이 있음.
+복잡한 레이아웃으로 초기 방문자 이탈률이 높아질 수 있음.</p></div>
+            </td>
+            <td>
+                <div class="box-top"><p>ST 전략</p></div>
+                <div class="box-bottom"><p>퀵 서비스 메뉴를 웹 디자인 트렌드를 반영하여 더욱 직관적
+이고 사용자 친화적으로 개선함
+사용자 데이터를 기반으로 분석하여 사용자들의 이용시간을
+늘림</p></div>
+            </td>
+            <td>
+                <div class="box-top"><p>WT 전략</p></div>
+                <div class="box-bottom"><p>메뉴와 레이아웃을 단순화해 이탈률을 줄임.
+사용자 데이터로 불편 요소를 파악하고 배치를 재구성함.</p></div>
+            </td>
+        </tr>
+    </table>
+    <h1 class="gallery-title">Discription</h1>
+    <section class="image-gallery">
+        <img src="Untitled-1.png" alt="">
+        <img src="Untitled-2.png" alt="">
+        <img src="Untitled-3.png" alt="">
+        <img src="Untitled.png" alt="">
+    </section>
+    <footer class="footer">
+        <p>@dmsgyrla @whoisapple_ @jimin112006 @se1i_z</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+    }
+    body {
+        background-color: #140E0E;
+    }
+    header {
+        display: flex;
+        justify-content: center;
+    }
+    /* 네비게이션 */
+    nav {
+        background-image: url(navigation_.png);
+        width: 1280px;
+        height: 75px;
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        padding-right: 20px;
+        margin: 0 auto;
+        margin-bottom: 0;
+        position: relative;
+        z-index: 1000;
+    }
+    nav a {
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+        padding: 15px;
+        display: inline-block;
+    }
+    ul {
+        display: inline;
+        margin: 0;
+        padding: 0;
+    }
+    ul li {display: inline-block;}
+    ul li:hover{background-image: url(nav_hover.png); }
+    ul li:hover ul {display: block;}
+    ul li ul{
+        position: absolute;
+        width: 190px;
+        display: none;
+        z-index: 2000;
+        position: absolute;
+    }
+    ul li ul li {
+        display: block;
+    }
+    ul li ul li a {display: block !important;}
+    a {
+        text-decoration: none;
+    }
+    #hover1 {
+        background-image: url(nav_hover2.png);
+    }
+    #hover2 {
+        background-image: url(nav_hover3.png);
+        background-repeat: no-repeat;
+    }
+    .hover1:hover::after {
+        content: "";
+        inset: 0;
+        background-image: url(video_basic_hover.png);
+    }
+    .content-container {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 40px 20px;
+    }
+    .section-main {
+        margin-bottom: 60px;
+    }
+    .section-main img {
+        width: 100%;
+    }
+    .media-section {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        align-items: stretch;
+    }
+    .video-box {
+        display: flex;
+        flex-direction: column;
+    }
+    .video-box video {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+    .side-box {
+        background: rgba(255,255,255,0.05);
+        width: 300px;
+        padding: 20px;
+        border-radius: 10px;
+    }
+    @media (max-width: 900px) {
+        .video-box,
+        .side-box {
+            width: 100%;
+        }
+        nav {
+            width: 100%;
+            background-size: cover;
+        }
+    }
+    aside p {
+        color: whitesmoke;
+        line-height: 1.6;
+        margin: 30px
+    }
+    h1 {
+        color: red;
+        font-size: 80px;
+        font-family:Arial, Helvetica, sans-serif;
+    }
+    h2 {
+        color: whitesmoke
+    }
+    .banner-wrap {
+        position: relative;
+        width: 100%;
+    }
+    .banner-wrap img {
+        width: 100%;
+    }
+    .banner-text {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+    }
+    .footer {
+        background: #000;
+        padding: 30px;
+        text-align: center;
+        color: white;
+    }
+</style>
+<body>
+    <header>
+        <a href="index.html"><img src="Bamti_hiphipdong.png"></a>
+    </header>
+    <nav>
+        <ul>
+            <li>
+                <a href="index.html"><img src="video.png" alt=""></a>
+                <ul>
+                    <li id="hover1"><a href="video_basic.html" clas="hover1"><img src="video_basic.png" alt=""></a></li>
+                    <li id="hover2"><a href="motion.html"><img src="motion.png" alt=""></a></li>
+                </ul>
+            </li>
+        </ul>
+        <ul>
+            <li>
+                <a href="index.html"><img src="gifack.png" alt=""></a>
+                <ul>
+                    <li id="hover1"><a href="gifack_basic_last.html" clas="hover1"><img src="gifack_last.png" alt=""></a></li>
+                    <li id="hover1"><a href="coupang.html"><img src="contants_middle.png" alt=""></a></li>
+                    <li id="hover2"><a href="kaywon.html"><img src="contants_last.png" alt=""></a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <div class="content-container">
+        <main class="section-main">
+            <div class="banner-wrap">
+                <img src="video_basic_baner.png" alt="">
+                <div class="banner-text">
+                    <h2>디지털미디어디자인과 신입생을 위한</h2>
+                    <h1>학교내의 매너들</h1>
+                </div>
+            </div>
+        </main>
+        <div class="media-section">
+            <main class="video-box">
+                <video controls>
+                    <source src="KakaoTalk_20251127_153900009.mp4" type="video/mp4">
+                </video>
+            </main>
+            <aside class="side-box">
+                <p>학교는 다양한 학생들이 함께 어울려 생활하고 학습하는 공동의 공간입니다.
+모두가 쾌적하게 지내기 위해서는 서로를 배려하는 기본적인 예절이 필요합니다.
+이 영상은 신입생들이 알아두면 좋을 학교 내 수칙들을 공익광고의 형태로 소개하며, 올바른 학교생활의 시작을 응원합니다.</p>
+            </aside>
+        </div>
+    </div>
+    <footer class="footer">
+        <p>@dmsgyrla @whoisapple_ @jimin112006 @se1i_z</p>
+    </footer>
+</body>
+</html>

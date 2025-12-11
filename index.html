@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    }
+    body {
+        background-color: #140E0E;
+    }
+    header {
+        display: flex;
+        justify-content: center;
+    }
+    /* 네비게이션 */
+    nav {
+        background-image: url(navigation_.png);
+        width: 1280px;
+        height: 75px;
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        padding-right: 20px;
+        margin: 0 auto;
+        margin-bottom: 0;
+    }
+    nav a {
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+        padding: 15px;
+        display: inline-block;
+    }
+    ul {
+        display: inline;
+        margin: 0;
+        padding: 0;
+    }
+    ul li {display: inline-block;}
+    ul li:hover{background-image: url(nav_hover.png); }
+    ul li:hover ul {display: block;}
+    ul li ul{
+        position: absolute;
+        width: 190px;
+        display: none;
+    }
+    ul li ul li {
+        display: block;
+    }
+    ul li ul li a {display: block !important;}
+    a {
+        text-decoration: none;
+    }
+    #hover1 {
+        background-image: url(nav_hover2.png);
+    }
+    #hover2 {
+        background-image: url(nav_hover3.png);
+        background-repeat: no-repeat;
+    }
+    .hover1:hover::after {
+        content: "";
+        inset: 0;
+        background-image: url(video_basic_hover.png);
+    }
+    main {
+        width:1920px;
+        height:1080px;
+        background-image: url(background_hiphippdong.jpg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .main {
+        max-width: 1280px;
+        width: 100%;
+        margin: 50px auto;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        justify-items: center;
+        gap: 40px;
+    }
+    main img {
+        width: 100%;
+        max-width: 1000px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+    /* 
+    .main .sub {
+        width: 350px;
+        flex: 1 1 calc(25% - 20px);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    */
+    .sub {
+        width: 100%;
+        max-width: 280px;
+    }
+    .sub img {
+        width: 100%;
+        height: auto;
+    }
+    div h1 {
+        font-size: 64px;
+        color: whitesmoke;
+    }
+    div p {
+        color: whitesmoke;
+    }
+    li {
+        color: whitesmoke;
+        font-size: 48px;
+    }
+    @media (max-width: 1280px) {
+        .main {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+    @media (max-width: 640px) {
+        .main {
+            grid-template-columns: repeat(1, 1fr);
+        }
+    }
+    .footer {
+        background: #000;
+        padding: 30px;
+        text-align: center;
+        color: white;
+    }
+</style>
+<body>
+    <header>
+        <a href="index.html"><img src="Bamti_hiphipdong.png"></a>
+    </header>
+    <nav>
+        <ul>
+            <li>
+                <a href="index.html"><img src="video.png" alt=""></a>
+                <ul>
+                    <li id="hover1"><a href="video_basic.html" clas="hover1"><img src="video_basic.png" alt=""></a></li>
+                    <li id="hover2"><a href="motion.html"><img src="motion.png" alt=""></a></li>
+                </ul>
+            </li>
+        </ul>
+        <ul>
+            <li>
+                <a href="index.html"><img src="gifack.png" alt=""></a>
+                <ul>
+                    <li id="hover1"><a href="gifack_basic_last.html" clas="hover1"><img src="gifack_last.png" alt=""></a></li>
+                    <li id="hover1"><a href="coupang.html"><img src="contants_middle.png" alt=""></a></li>
+                    <li id="hover2"><a href="kaywon.html"><img src="contants_last.png" alt=""></a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <img src="gohwajill.png" alt="" width="1000px">
+    </main>
+    <div class="main">
+        <div class="sub">
+            <img src="handsome_food.jpg" alt=""><h1>김은효</h1>
+            <li>2006.12.13</li>
+        </div>
+        <div class="sub">
+            <img src="handsome_cool1.png" alt=""><h1>박시원</h1>
+            <li>2006.10.16</li>
+        </div>
+        <div class="sub">
+            <img src="handsome_minji1.jpg" alt=""><h1>이지민</h1>
+            <li>2006.11.20</li>
+        </div>
+        <div class="sub">
+            <img src="me.png" alt=""><h1>장세원</h1>
+            <li>2006.05.29</li>
+        </div>
+    </div>
+    <footer class="footer">
+        <p>@dmsgyrla @whoisapple_ @jimin112006 @se1i_z</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+    }
+    body {
+        background-color: #140E0E;
+    }
+    header {
+        display: flex;
+        justify-content: center;
+    }
+    /* 네비게이션 */
+    nav {
+        background-image: url(navigation_.png);
+        width: 1280px;
+        height: 75px;
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        padding-right: 20px;
+        margin: 0 auto;
+        margin-bottom: 0;
+    }
+    nav a {
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+        padding: 15px;
+        display: inline-block;
+    }
+    nav ul {
+        display: inline;
+        margin: 0;
+        padding: 0;
+    }
+    nav ul li {display: inline-block;}
+    nav ul li:hover{background-image: url(nav_hover.png); }
+    nav ul li:hover ul {display: block;}
+    nav ul li ul{
+        position: absolute;
+        width: 190px;
+        display: none;
+    }
+    nav ul li ul li {
+        display: block;
+    }
+    nav ul li ul li a {display: block !important;}
+    a {
+        text-decoration: none;
+    }
+    #hover1 {
+        background-image: url(nav_hover2.png);
+    }
+    #hover2 {
+        background-image: url(nav_hover3.png);
+        background-repeat: no-repeat;
+    }
+    .hover1:hover::after {
+        content: "";
+        inset: 0;
+        background-image: url(video_basic_hover.png);
+    }
+    .top-section {
+        max-width: 1280px;
+        margin: 40 auto;
+        display: flex;
+        gap: 40px;
+    }
+    .main-img {
+        flex: 2;
+    }
+    .main-img img {
+        width: 100%;
+        height: auto;
+    }
+    .side-text {
+        flex: 1;
+        padding: 20px;
+        border-radius: 10px;
+        background: #333;
+        color: whitesmoke;
+    }
+    .middle-video {
+        max-width: 1280px;
+        margin: 80px auto 40px;
+        text-align: center;
+    }
+    .middle-video video {
+        width: 100%;
+        max-width: 1200px;
+        border-radius: 10px;
+    }
+    .middle-video h1 {
+        margin-top: 20px;
+        color: whitesmoke;
+    }
+    .container {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+        flex-wrap: wrap;
+    }
+    main {
+        flex: 1 1 600px;
+    }
+    main img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+    aside {
+        flex: 1 1 300px;
+    }
+    .text-box {
+        background: #eee;
+        padding: 20px;
+        border-radius: 10px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    aside li {
+        margin-top: 20px;
+        line-height: 1.6;
+        margin-left: 20px;
+    }
+    .footer {
+        background: #000;
+        padding: 30px;
+        text-align: center;
+        color: white;
+    }
+</style>
+<body>
+    <header>
+        <a href="index.html"><img src="Bamti_hiphipdong.png"></a>
+    </header>
+    <nav>
+        <ul>
+            <li>
+                <a href="index.html"><img src="video.png" alt=""></a>
+                <ul>
+                    <li id="hover1"><a href="video_basic.html" clas="hover1"><img src="video_basic.png" alt=""></a></li>
+                    <li id="hover2"><a href="motion.html"><img src="motion.png" alt=""></a></li>
+                </ul>
+            </li>
+        </ul>
+        <ul>
+            <li>
+                <a href="index.html"><img src="gifack.png" alt=""></a>
+                <ul>
+                    <li id="hover1"><a href="gifack_basic_last.html" clas="hover1"><img src="gifack_last.png" alt=""></a></li>
+                    <li id="hover1"><a href="coupang.html"><img src="contants_middle.png" alt=""></a></li>
+                    <li id="hover2"><a href="kaywon.html"><img src="contants_last.png" alt=""></a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <div class="container">
+        <section class="top-section">
+            <main class="main-img">
+                <img src="gifack_basic.png" alt="">
+            </main>
+            <aside class="side-text">
+                <ul>
+                    <li><strong>주제</strong>: 우리는 디미디입니다.</li>
+                    <li><strong>핵심 타깃</strong>: 계원예술대학교 재학생</li>
+                    <li><strong>매체</strong>: LED WALL</li>
+                    <li>
+                        <strong>내용</strong>: 디미디의 성향을 MBTI 기반으로 소개하는 영상. 각 MBTI의 
+                        성향을 시각적으로 표현하여 디미디의 성격적 특성을 
+                        이해하기 쉽게 전달함.
+                    </li>
+                    <li><strong>일정</strong>: 2025.05.15.~</li>
+                </ul>
+            </aside>
+        </section>
+    </div>
+    
+    <section class="middle-video">
+        <video src="Video Project 4.mp4" controls></video>
+        <h1>우리는 디미디입니다.</h1>
+    </section>
+    <footer class="footer">
+        <p>@dmsgyrla @whoisapple_ @jimin112006 @se1i_z</p>
+    </footer>
+</body>
+</html>
